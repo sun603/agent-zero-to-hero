@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>红灯？黄灯？绿灯？—— Agent 放行判断训练</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🚦 Agent 放行判断训练</h1>
+    <p class="sub">看一条 Agent 的执行请求，决定：放行、追问，还是拒绝。答错的题自动进错题本。规则见仓库里的 <code>safety.md</code>。</p>
+  </header>
+  <nav id="filters" class="chips" aria-label="筛选"></nav>
+  <section class="status">
+    <span id="progress"></span>
+    <span id="score"></span>
+    <button id="reset" class="link" type="button">清空记录</button>
+  </section>
+  <main id="card" class="card"></main>
+  <footer>键盘：1 放行 · 2 追问 · 3 拒绝 · 回车下一题</footer>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

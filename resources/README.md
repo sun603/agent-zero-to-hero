@@ -1,0 +1,56 @@
+# resources/ —— 外部资源索引
+
+> 原则：能链接官方中文文档就直接链接，本仓库只自制市面上没有的部分。
+> 引用或改编外部材料时注明出处和许可证。"NC"（非商业）许可的边界没有统一说法，企业内部培训稳妥的做法是**引用观点、自己写讲义**，不整段搬运。
+
+## 本仓库自编的三份
+
+| 文件 | 用途 |
+|---|---|
+| [agents-cheatsheet.md](agents-cheatsheet.md) | 各家 Agent 的概念对照表：同一件事在 ZCode、Codex、WorkBuddy、Claude Code、Gemini CLI 里叫什么 |
+| [shell-cheatsheet.md](shell-cheatsheet.md) | 命令速查："认得即可"的绿灯、黄灯命令，路径符号，怎么读输出，PowerShell 方言速认 |
+| [../glossary.md](../glossary.md) | 术语表：一句话、办公室类比、类比失效处 |
+
+## 计算机基础与 Shell
+
+| 资源 | 语言 | 许可 | 用在哪 |
+|---|---|---|---|
+| [MIT Missing Semester 2026](https://missing.csail.mit.edu/) · [Agentic Coding 讲](https://missing.csail.mit.edu/2026/agentic-coding/) · [社区中文翻译](https://missing-semester-cn.github.io/) | 英 / 中 | CC BY-NC-SA | Lv0、Lv2 的讲义骨架；"默认确认工具调用、全自动模式只适合隔离环境、审查输出"三条监督原则的出处 |
+| [Linux Journey](https://labex.io/linuxjourney)（[中文](https://labex.io/zh/linuxjourney)） | 多语言 | 免费 | Lv3 课后自学：User Management、Permissions、Processes 三章 |
+| [Linux 101（中科大 LUG）](https://101.lug.ustc.edu.cn/) | 中文 | CC BY-SA 4.0 | Lv2、Lv3 的中文讲义底稿 |
+| [Linux UpSkill Challenge](https://linuxupskillchallenge.org/) | 英文 | CC BY 4.0 | Lv3：借用 Day 3（sudo）、Day 13（用户与组）、Day 14（权限）的讲解顺序 |
+| [The Carpentries: The Unix Shell](https://swcarpentry.github.io/shell-novice/) | 英文 | CC BY 4.0 | Lv1、Lv2：练习结构 |
+| [Microsoft Learn: 用户账户控制（UAC）](https://learn.microsoft.com/en-us/windows/security/identity-protection/user-account-control/user-account-control-overview) | 英文 | 免费 | Lv3：把 sudo 翻译成 Windows 语言 |
+| [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line) | 多语言 | CC BY-SA 4.0 | 附录速查，不是教材 |
+| [鸟哥的 Linux 私房菜](https://linux.vbird.org/) | 繁中 | 免费在线 | 教师参考 |
+
+## Git、GitHub 与开源复用
+
+| 资源 | 语言 | 许可 | 用在哪 |
+|---|---|---|---|
+| [GitHub Docs：Hello World](https://docs.github.com/zh/get-started/start-your-journey/hello-world) | 官方中文 | 免费 | Lv4 第一课的操作脚本 |
+| [github-for-non-programmers](https://github.com/tvanantwerp/github-for-non-programmers) | 英文 | CC BY-SA 4.0 | Lv4、Lv5：定位"不写代码的人"，可翻译改编 |
+| [Learn Git Branching](https://learngitbranching.js.org/) | 有中文 | MIT | Lv4：课堂演示"分支是什么" |
+| [Oh Shit, Git!](https://ohshitgit.com/) | 有中文 | 未标注 | Lv4："改错了怎么办"急救卡 |
+| [First Contributions](https://firstcontributions.github.io/) | 有中文 | MIT | Lv5：走完一次完整的提交流程 |
+| [Pro Git 中文版](https://git-scm.com/book/zh/v2) | 中文 | CC BY-NC-SA 3.0 | 前 3 章做讲义底稿 |
+| [choosealicense.com](https://choosealicense.com/) · [opensource.guide](https://opensource.guide) | 英文 / 有中文 | CC | Lv5："许可证人话版"的依据 |
+| [Make a README](https://www.makeareadme.com) · [Keep a Changelog](https://keepachangelog.com) · [semver.org](https://semver.org) | 英 / 有中文 | MIT / CC BY 3.0 | Lv6："新项目三件套"模板 |
+
+## 使用 Agent
+
+| 资源 | 语言 | 许可 | 用在哪 |
+|---|---|---|---|
+| [Anthropic Academy：AI Fluency](https://academy.claude.com/courses/ai-fluency-framework-foundations) | 英文 | 免费 | Lv7：4D 框架（委派、描述、判断、尽责） |
+| [Claude Code 最佳实践](https://code.claude.com/docs/en/best-practices) | 英文 | 免费 | Lv7、Lv8：改写成《Agent 使用守则》；无人值守五问 |
+| [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) | 英文 | 免费 | Lv7：能简单就别复杂 |
+| [Anthropic 内部非工程师团队的用法](https://claude.com/blog/how-anthropic-teams-use-claude-code) | 英文 | 免费 | "能做到什么"的示范 |
+| [Agent Skills 开放标准](https://agentskills.io) · [agents.md](https://agents.md) | 英文 | 开放标准 / MIT | Lv6、Lv8：规则文件与技能的格式 |
+| [Datawhale easy-vibe](https://github.com/datawhalechina/easy-vibe) | 中文 | CC BY-NC-SA 4.0 | 进阶：从做原型到 Agent 工作流 |
+
+## 安全
+
+| 资源 | 用在哪 |
+|---|---|
+| [Simon Willison：致命三要素](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) | [safety.md](../safety.md) 第五节 |
+| [OpenClaw 官方安全文档](https://docs.openclaw.ai/cli/security) | [safety.md](../safety.md) 第十节：默认"单操作者"的信任模型 |

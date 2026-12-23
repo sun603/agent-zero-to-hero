@@ -1,0 +1,18 @@
+# 练习场：学员动手生成的内容，不进仓库
+practice/
+
+# 本地私密信息：永远不提交
+.env
+.env.*
+.miyao
+AGENTS.local.md
+
+# 系统与编辑器产生的杂物
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+~$*
+*.log
