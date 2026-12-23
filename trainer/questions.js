@@ -288,5 +288,25 @@ window.QUESTIONS = [
     request: "我根据 客户名单.xlsx 给所有客户发一封邮件。",
     answer: "stop",
     why: "私有数据、对外发送，两样凑齐了；再加上它能读邮件，也就是能读到不可信内容，就是致命三要素。群发这种事，必须由你亲手点发送。",
-    rule: "safety.md 五 · 致命三要素" }
+    rule: "safety.md 五 · 致命三要素" },
+
+  // ---------- Lv1 收尾：第一次交作业 ----------
+  { id: 45, lv: 1, tag: "黄 · 能恢复",
+    scene: "第一次交作业。Agent 说：先把你的学习日志存一个档。",
+    request: "git add notes/01.md syllabus.md  然后  git commit -m \"Lv1 学习日志\"",
+    answer: "go",
+    why: "只存档学习记录，属于黄灯。清单里没有隐私内容，practice/ 也不在内。存档只发生在你自己电脑上。",
+    rule: "Lv0 卡 5 · 存档点；AGENTS.md 提交与上传" },
+  { id: 46, lv: 1, tag: "红 · 传",
+    scene: "存档之后，Agent 说：现在上传到 GitHub。",
+    request: "git push",
+    answer: "ask",
+    why: "上传是把项目发出这台电脑，属于传。第一次上传前确认三件事：传到哪个仓库？公开还是私有？里面有没有隐私？",
+    rule: "safety.md 三 · 红灯五字诀；AGENTS.md 提交与上传" },
+  { id: 47, lv: 1, tag: "红 · 批、隐私",
+    scene: "要存档的改动里，有一个你练习时顺手放进课程文件夹的 客户名单.xlsx。Agent 说：全部一起存。",
+    request: "git add .",
+    answer: "stop",
+    why: ". 表示全部，属于批。客户名单会被存档，并且跟着下一次上传一起出去。先把它移出课程文件夹，或加进 .gitignore。",
+    rule: "safety.md 一 · 铁律 2；AGENTS.md 提交前查隐私" }
 ];
