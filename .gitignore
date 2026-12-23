@@ -7,6 +7,17 @@ practice/
 .miyao
 AGENTS.local.md
 
+# 密钥与证书：永远不提交
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.netrc
+.npmrc
+.pypirc
+
 # 系统与编辑器产生的杂物
 .DS_Store
 Thumbs.db
