@@ -16,7 +16,7 @@
 | 3 | [用户、root 与权限](levels/03-users-permissions/README.md) | 弹窗要 sudo，或报 Permission denied | ⬜ 待编写 | ⬜ |
 | 4 | [Git：给项目装上时光机](levels/04-git/README.md) | 它把文件改坏了 | ⬜ 待编写 | ⬜ |
 | 5 | [GitHub 与复用](levels/05-github-reuse/README.md) | 网上有人做过一样的东西 | ⬜ 待编写 | ⬜ |
-| 6 | [项目与最小工程流程](levels/06-project-workflow/README.md) | 文件到处都是，别人看不懂 | ⬜ 待编写 | ⬜ |
+| 6 | [项目与最小工程流程](levels/06-project-workflow/README.md) | 文件到处都是，别人看不懂 | 🔰 “项目目录选在哪”一节已写，其余待编写 | ⬜ |
 | 7 | [委派与验收](levels/07-delegate-verify/README.md) | 忙了半天，省下的时间又还回去了 | ⬜ 待编写 | ⬜ |
 | 8 | [安全与沉淀（结业）](levels/08-safety-scale/README.md) | 差点把客户名单传上去 | ⬜ 待编写 | ⬜ |
 
@@ -69,7 +69,7 @@
 ### 6. 项目与最小工程流程
 
 - 情景：做了半天，文件到处都是，别人看不懂。
-- 核心概念：为什么一个文件夹就是一个项目；目录结构；README、.gitignore、AGENTS.md；需求 → 计划 → 小步 → 验收 → 存档 → 记录；Issue 当待办。
+- 核心概念：项目目录选在哪（主目录和桌面为什么不行）；什么时候新建一个项目；为什么一个文件夹就是一个项目；目录结构；README、.gitignore、AGENTS.md；需求 → 计划 → 小步 → 验收 → 存档 → 记录；Issue 当待办。
 - 动手产出：给自己的项目补齐三件套，写第一份任务单。
 - 完成标准：给一个"新建文件夹 (3)"，能把它改造成一个别人接手看得懂的项目。
 
