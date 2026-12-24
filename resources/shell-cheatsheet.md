@@ -25,7 +25,12 @@ cp  -v  "./数据/a.csv"  "./备份/a.csv"
 | `head -n 20 文件`、`tail -n 20 文件` | 看前 20 行；看后 20 行（看报错常用 `tail`） |
 | `grep "关键词" 文件` | 找出文件里含关键词的行 |
 | `find . -name "*.csv"` | 从这里往下，找出所有 `.csv` |
-| `tree` | 画出树形图 |
+| `tree` | 画出树形图（没装时它会改用 `find` 或 `ls -R`） |
+| `sort -n 文件` | 按数字大小排好序，显示出来 |
+| `awk -F, '…' 文件` | 按列处理表格：取第几列、求和 |
+| `ps`、`ps -ef` | 列出正在运行的进程（Windows 的 Git Bash 只列得出它自己启动的） |
+| `echo "一句话"` | 把这句话显示出来 |
+| `sleep 30` | 什么都不做，等 30 秒 |
 | `wc -l 文件` | 数有几行 |
 | `whoami` | 我是以哪个账号在操作 |
 | `git status`、`git log`、`git diff` | 存档状态；存档点列表；这次改了什么 |
@@ -44,7 +49,7 @@ cp  -v  "./数据/a.csv"  "./备份/a.csv"
 
 ## 🔴 红灯
 
-不在速查表里。看到 `rm`、`sudo`、`>`、`push`、`install`、`-r`、`*`，回到 [safety.md](../safety.md) 第三节。
+不在速查表里。看到 `rm`、`sudo`、`>`、`push`、`install`、`kill -9`、`-r`、`*`，回到 [safety.md](../safety.md) 第三节。
 
 ## 路径符号
 

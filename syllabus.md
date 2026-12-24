@@ -21,7 +21,7 @@
 |---|---|---|---|---|
 | 0 | [开工：你和 Agent 的分工](levels/00-start/README.md) | 第一次打开就弹出一串"是否允许" | ✅ 已编写 | ⬜ |
 | 1 | [文件与路径：Agent 的工作台](levels/01-files-paths/README.md) | 它说找不到文件；学完要交第一次作业 | ✅ 已编写 | ⬜ |
-| 2 | [操作系统与 Shell](levels/02-os-shell/README.md) | 屏幕上滚过一串看不懂的命令 | ⬜ 待编写 | ⬜ |
+| 2 | [操作系统与 Shell](levels/02-os-shell/README.md) | 屏幕上滚过一串看不懂的命令 | ✅ 已编写 | ⬜ |
 | 3 | [用户、root 与权限](levels/03-users-permissions/README.md) | 弹窗要 sudo，或报 Permission denied | ⬜ 待编写 | ⬜ |
 | 4 | [Git：给项目装上时光机](levels/04-git/README.md) | 它把文件改坏了 | ⬜ 待编写 | ⬜ |
 | 5 | [GitHub 与复用](levels/05-github-reuse/README.md) | 网上有人做过一样的东西 | ⬜ 待编写 | ⬜ |
@@ -49,15 +49,15 @@
 
 | 能力项 | 上手篇 | 进阶篇 |
 |---|---|---|
-| 基础 Unix 命令 | ✅ Lv1；⬜ Lv2；[命令速查](resources/shell-cheatsheet.md) | — |
-| 基础系统概念 | ⬜ Lv2：操作系统管硬件、文件、进程、用户 | ⬜ Lv9 |
+| 基础 Unix 命令 | ✅ Lv1；✅ Lv2；[命令速查](resources/shell-cheatsheet.md) | — |
+| 基础系统概念 | ✅ Lv2 卡 1：操作系统管硬件、文件、进程、用户 | ⬜ Lv9 |
 | root 用户 | ⬜ Lv3 | ⬜ Lv9：root 的来历 |
-| 进程（桌面 app 和 `cat` 都是进程） | ⬜ Lv2：一张卡 | ⬜ Lv9：整关 |
-| 从 shell 到图形界面的历史 | ⬜ Lv2：一句话 | ⬜ Lv9 |
+| 进程（桌面 app 和 `cat` 都是进程） | ✅ Lv2 卡 2 | ⬜ Lv9：整关 |
+| 从 shell 到图形界面的历史 | ✅ Lv2 卡 2：一句话 | ⬜ Lv9 |
 | 编程语言、编译、动态与静态、编译型与脚本型 | ⬜ Lv5：脚本读得懂，编译好的读不懂 | ⬜ Lv10 |
 | 认识 Java、C/C++、JavaScript、Rust、Python | ⬜ Lv5：语言、后缀、包管理器对照 | ⬜ Lv10 |
 | 编译器、解释器 | — | ⬜ Lv10 |
-| 数据库、Redis | ⬜ Lv2：一句话；✅ [safety.md](safety.md) 第十节：一句背景 | ⬜ Lv11 |
+| 数据库、Redis | ✅ Lv2 卡 2：一句话；✅ [safety.md](safety.md) 第十节：一句背景 | ⬜ Lv11 |
 | 加密、解密、对称与非对称 | ⬜ Lv4：密钥不能进 Git；⬜ Lv5：密钥对与哈希；✅ [safety.md](safety.md) 铁律 2：加密连接不等于对服务商加密 | ⬜ Lv12 |
 | 做练习题、做错了有人讲 | ✅ [判断训练](trainer/index.html)：放行判断 + 基础练习；✅ 陪练讲错题。题目随各关陆续补 | — |
 
