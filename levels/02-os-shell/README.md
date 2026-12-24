@@ -32,7 +32,7 @@
 
 - [resources/shell-cheatsheet.md](../../resources/shell-cheatsheet.md)：本关的速查表
 - MIT Missing Semester 的 “Command-line Environment” 讲（[英文](https://missing.csail.mit.edu/2026/command-line-environment/)，有[社区中文翻译](https://missing-semester-cn.github.io/)）
-- [Linux 101（中科大 LUG）](https://101.lug.ustc.edu.cn/)：中文讲义底稿
+- [Linux 101（中科大 LUG）](https://101.lug.ustc.edu.cn/)：参考讲义，只借讲解顺序和例子，讲义自编
 
 ## 讲义写好之前可以先做的事
 

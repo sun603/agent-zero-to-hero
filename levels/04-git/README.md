@@ -30,7 +30,7 @@
 - [GitHub Docs：Hello World](https://docs.github.com/zh/get-started/start-your-journey/hello-world)（官方中文，明说不需要会写代码）
 - [Learn Git Branching](https://learngitbranching.js.org/)：课堂上演示“分支是什么”
 - [Oh Shit, Git!](https://ohshitgit.com/)：改错了怎么办的急救卡
-- [github-for-non-programmers](https://github.com/tvanantwerp/github-for-non-programmers)：定位“不写代码的人”，可翻译改编
+- [github-for-non-programmers](https://github.com/tvanantwerp/github-for-non-programmers)：定位“不写代码的人”；只参考选题和举例，讲义自编
 
 ## 讲义写好之前可以先做的事
 

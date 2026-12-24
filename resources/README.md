@@ -15,9 +15,9 @@
 
 | 资源 | 语言 | 许可 | 用在哪 |
 |---|---|---|---|
-| [MIT Missing Semester 2026](https://missing.csail.mit.edu/) · [Agentic Coding 讲](https://missing.csail.mit.edu/2026/agentic-coding/) · [社区中文翻译](https://missing-semester-cn.github.io/) | 英 / 中 | CC BY-NC-SA | Lv0、Lv2 的讲义骨架；"默认确认工具调用、全自动模式只适合隔离环境、审查输出"三条监督原则的出处 |
+| [MIT Missing Semester 2026](https://missing.csail.mit.edu/) · [Agentic Coding 讲](https://missing.csail.mit.edu/2026/agentic-coding/) · [社区中文翻译](https://missing-semester-cn.github.io/) | 英 / 中 | CC BY-NC-SA | Lv0 的讲义引用了它的三条观点并附链接（默认确认工具调用、全自动模式只适合隔离环境、审查输出）；讲义自编，没有改编它的原文。Lv2 写讲义时照此办理 |
 | [Linux Journey](https://labex.io/linuxjourney)（[中文](https://labex.io/zh/linuxjourney)） | 多语言 | 免费 | Lv3 课后自学：User Management、Permissions、Processes 三章 |
-| [Linux 101（中科大 LUG）](https://101.lug.ustc.edu.cn/) | 中文 | CC BY-SA 4.0 | Lv2、Lv3 的中文讲义底稿 |
+| [Linux 101（中科大 LUG）](https://101.lug.ustc.edu.cn/) | 中文 | CC BY-SA 4.0 | Lv2、Lv3 的参考讲义：只借讲解顺序和例子，讲义自编 |
 | [Linux UpSkill Challenge](https://linuxupskillchallenge.org/) | 英文 | CC BY 4.0 | Lv3：借用 Day 3（sudo）、Day 13（用户与组）、Day 14（权限）的讲解顺序 |
 | [The Carpentries: The Unix Shell](https://swcarpentry.github.io/shell-novice/) | 英文 | CC BY 4.0 | Lv1、Lv2：练习结构 |
 | [Microsoft Learn: 用户账户控制（UAC）](https://learn.microsoft.com/en-us/windows/security/identity-protection/user-account-control/user-account-control-overview) | 英文 | 免费 | Lv3：把 sudo 翻译成 Windows 语言 |
@@ -29,11 +29,11 @@
 | 资源 | 语言 | 许可 | 用在哪 |
 |---|---|---|---|
 | [GitHub Docs：Hello World](https://docs.github.com/zh/get-started/start-your-journey/hello-world) | 官方中文 | 免费 | Lv4 第一课的操作脚本 |
-| [github-for-non-programmers](https://github.com/tvanantwerp/github-for-non-programmers) | 英文 | CC BY-SA 4.0 | Lv4、Lv5：定位"不写代码的人"，可翻译改编 |
+| [github-for-non-programmers](https://github.com/tvanantwerp/github-for-non-programmers) | 英文 | CC BY-SA 4.0 | Lv4、Lv5：定位"不写代码的人"；只参考选题和举例，讲义自编 |
 | [Learn Git Branching](https://learngitbranching.js.org/) | 有中文 | MIT | Lv4：课堂演示"分支是什么" |
 | [Oh Shit, Git!](https://ohshitgit.com/) | 有中文 | 未标注 | Lv4："改错了怎么办"急救卡 |
 | [First Contributions](https://firstcontributions.github.io/) | 有中文 | MIT | Lv5：走完一次完整的提交流程 |
-| [Pro Git 中文版](https://git-scm.com/book/zh/v2) | 中文 | CC BY-NC-SA 3.0 | 前 3 章做讲义底稿 |
+| [Pro Git 中文版](https://git-scm.com/book/zh/v2) | 中文 | CC BY-NC-SA 3.0 | 前 3 章作参考：只引用观点，讲义自编 |
 | [choosealicense.com](https://choosealicense.com/) · [opensource.guide](https://opensource.guide) | 英文 / 有中文 | CC | Lv5："许可证人话版"的依据 |
 | [Make a README](https://www.makeareadme.com) · [Keep a Changelog](https://keepachangelog.com) · [semver.org](https://semver.org) | 英 / 有中文 | MIT / CC BY 3.0 | Lv6："新项目三件套"模板 |
 
