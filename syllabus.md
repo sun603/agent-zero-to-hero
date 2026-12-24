@@ -33,7 +33,7 @@
 
 | # | 关卡 | 引出它的情景 | 讲义 | 进度 |
 |---|---|---|---|---|
-| 9 | [进程：屏幕背后的程序](levels/09-processes/README.md) | 它说程序卡住了，要把它强制关掉 | ⬜ 待编写 | ⬜ |
+| 9 | [进程：屏幕背后的程序](levels/09-processes/README.md) | 它说程序卡住了，要把它强制关掉 | ✅ 已编写 | ⬜ |
 | 10 | [程序是用什么写的](levels/10-languages-compilers/README.md) | 安装命令里一会儿是 `pip`，一会儿是 `npm` | ⬜ 待编写 | ⬜ |
 | 11 | [数据库与 Redis](levels/11-databases/README.md) | 它说"连不上数据库" | ⬜ 待编写 | ⬜ |
 | 12 | [加密与密钥](levels/12-crypto-keys/README.md) | 它说"这个连接是加密的"，那能把客户名单贴进去吗 | ⬜ 待编写 | ⬜ |
@@ -50,10 +50,10 @@
 | 能力项 | 上手篇 | 进阶篇 |
 |---|---|---|
 | 基础 Unix 命令 | ✅ Lv1；✅ Lv2；[命令速查](resources/shell-cheatsheet.md) | — |
-| 基础系统概念 | ✅ Lv2 卡 1：操作系统管硬件、文件、进程、用户 | ⬜ Lv9 |
-| root 用户 | ✅ Lv3 | ⬜ Lv9：root 的来历 |
-| 进程（桌面 app 和 `cat` 都是进程） | ✅ Lv2 卡 2 | ⬜ Lv9：整关 |
-| 从 shell 到图形界面的历史 | ✅ Lv2 卡 2：一句话 | ⬜ Lv9 |
+| 基础系统概念 | ✅ Lv2 卡 1：操作系统管硬件、文件、进程、用户 | ✅ Lv9：进程的一生、常驻进程、端口 |
+| root 用户 | ✅ Lv3 | ✅ Lv9 卡 7：root 的来历 |
+| 进程（桌面 app 和 `cat` 都是进程） | ✅ Lv2 卡 2 | ✅ Lv9：整关 |
+| 从 shell 到图形界面的历史 | ✅ Lv2 卡 2：一句话 | ✅ Lv9 卡 8 |
 | 编程语言、编译、动态与静态、编译型与脚本型 | ✅ Lv5 卡 5：脚本读得懂，编译好的读不懂；✅ [语言速查](resources/language-cheatsheet.md) | ⬜ Lv10 |
 | 认识 Java、C/C++、JavaScript、Rust、Python | ✅ Lv5 卡 5；✅ [语言速查](resources/language-cheatsheet.md)：六种语言的后缀、包管理器、用途 | ⬜ Lv10 |
 | 编译器、解释器 | — | ⬜ Lv10 |
