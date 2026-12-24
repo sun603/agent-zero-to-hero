@@ -25,7 +25,7 @@
 | 3 | [用户、root 与权限](levels/03-users-permissions/README.md) | 弹窗要 sudo，或报 Permission denied | ✅ 已编写 | ⬜ |
 | 4 | [Git：给项目装上时光机](levels/04-git/README.md) | 它把文件改坏了 | ✅ 已编写 | ⬜ |
 | 5 | [GitHub 与复用](levels/05-github-reuse/README.md) | 网上有人做过一样的东西 | ✅ 已编写 | ⬜ |
-| 6 | [项目与最小工程流程](levels/06-project-workflow/README.md) | 文件到处都是，别人看不懂 | 🔰 “项目目录选在哪”一节已写，其余待编写 | ⬜ |
+| 6 | [项目与最小工程流程](levels/06-project-workflow/README.md) | 文件到处都是，别人看不懂 | ✅ 已编写 | ⬜ |
 | 7 | [委派与验收](levels/07-delegate-verify/README.md) | 忙了半天，省下的时间又还回去了 | ⬜ 待编写 | ⬜ |
 | 8 | [安全与沉淀](levels/08-safety-scale/README.md)（上手篇结业） | 差点把客户名单传上去 | ⬜ 待编写 | ⬜ |
 
@@ -72,11 +72,11 @@
 | 缓存；读便宜、输出贵；计费 | ⬜ Lv7：钱账和省钱习惯 | ⬜ Lv14 |
 | agent loop；turn；step | ✅ Lv0 卡 1：工作循环 | ⬜ Lv14：turn 与 step 的定义 |
 | tool（工具） | ✅ Lv0 卡 1 | ⬜ Lv14 |
-| skill、MCP | ✅ [safety.md](safety.md) 第七节（当风险讲）；⬜ Lv6：什么时候装、什么时候连；⬜ Lv8：什么时候做成技能 | ⬜ Lv15：各管什么 |
+| skill、MCP | ✅ [safety.md](safety.md) 第七节（当风险讲）；✅ Lv6 卡 6：什么时候装、什么时候连；⬜ Lv8：什么时候做成技能 | ⬜ Lv15：各管什么 |
 | computer use、browser use | ⬜ Lv8：没有命令可扫时的三看 | ⬜ Lv15：什么时候用哪个 |
 | memory（记忆） | ✅ Lv0 卡 1："新会话记得什么"；⬜ Lv8：会过时，也是隐私出口 | ⬜ Lv15 |
 | web search（联网搜索） | ✅ [safety.md](safety.md) 第五、六节（当风险讲）；⬜ Lv7：当能力用，追问出处 | ⬜ Lv15 |
-| 构建自己的 harness | ✅ Lv0（规则文件）；⬜ Lv6：配置；⬜ Lv8：把纠正沉淀成规则或技能 | ⬜ Lv15：组装。自己写循环不在本课程范围 |
+| 构建自己的 harness | ✅ Lv0（规则文件）；✅ Lv6 卡 3：三件套是最小 harness；⬜ Lv8：把纠正沉淀成规则或技能 | ⬜ Lv15：组装。自己写循环不在本课程范围 |
 
 ### 第 3 部分：实践能力判断
 
@@ -85,10 +85,11 @@
 | 受到启发，知道 Agent 能做什么 | ✅ Lv0 卡 6"它的强项和短板"；⬜ Lv2 起每关的动手是一件办公室里的真活 | — |
 | 端到端探索和交付 | ✅ Lv1：第一次交作业；✅ Lv5 卡 1：上传前三查；⬜ Lv7：交出一件自己的活；⬜ Lv8：真实小项目 | ⬜ Lv15：搭一套自己的 |
 | 处理多种问题 | ⬜ Lv7 题型册：读网页调研、处理表格、批量改名、起草文档 | — |
-| prompt 技巧 | ✅ [任务单模板](templates/task-brief.md)；⬜ Lv7：任务单不够用时的四招 | — |
+| prompt 技巧 | ✅ [任务单模板](templates/task-brief.md)；✅ Lv6 卡 5、动手第 4 步：第一份任务单；⬜ Lv7：任务单不够用时的四招 | — |
 | 会追问 | ✅ [safety.md](safety.md) 第四节（追问命令三句）；⬜ Lv7：追问结论三句 | — |
 | 用别人做好的东西：许可证、署名、供应链、打开别人的项目 | ✅ Lv5 卡 2–卡 6；✅ [safety.md](safety.md) 第七节 | — |
-| 会写规则 | ✅ Lv0 卡 4、[守则模板](templates/AGENTS-project.md)；⬜ Lv8：把纠正变成规则或技能 | ⬜ Lv15 |
+| 把一个文件夹做成项目：目录结构、三件套、最小流程 | ✅ Lv6 | — |
+| 会写规则 | ✅ Lv0 卡 4、[守则模板](templates/AGENTS-project.md)；✅ Lv6 卡 3；⬜ Lv8：把纠正变成规则或技能 | ⬜ Lv15 |
 | 会分配注意力 | ✅ [safety.md](safety.md)、[判断训练](trainer/index.html) | — |
 
 ## 各关目标与完成标准
@@ -143,7 +144,7 @@
 
 - 情景：做了半天，文件到处都是，别人看不懂。
 - 核心概念：项目目录选在哪（主目录和桌面为什么不行）；什么时候新建一个项目；为什么一个文件夹就是一个项目；目录结构；README、.gitignore、AGENTS.md 三件套就是给 Agent 搭的最小 harness，以及什么时候装别人的技能、什么时候连 MCP；需求 → 计划 → 小步 → 验收 → 存档 → 记录；Issue 当待办。
-- 动手产出：给自己的项目补齐三件套，写第一份任务单。
+- 动手产出：把一个"新建文件夹 (3)"改造成项目：先核对出正确的结果，再存档、写任务单，按原始资料、做法、产出整理，补齐三件套，小步存档。
 - 完成标准：给一个"新建文件夹 (3)"，能把它改造成一个别人接手看得懂的项目。
 
 ### 7. 委派与验收
