@@ -3,23 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>红灯？黄灯？绿灯？—— Agent 放行判断训练</title>
+  <title>Agent 判断训练 —— 放行判断与基础练习</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <h1>🚦 Agent 放行判断训练</h1>
-    <p class="sub">看一条 Agent 的执行请求，决定：放行、追问，还是拒绝。答错的题自动进错题本。规则见仓库里的 <code>safety.md</code>。</p>
+    <h1>🚦 Agent 判断训练</h1>
+    <p class="sub">两种题。<b>放行判断</b>：看一条 Agent 的执行请求，决定放行、追问还是拒绝。<b>基础练习</b>：单选题，考讲义里的概念。答错的题自动进错题本，每道题都有题号，可以请陪练讲。规则见仓库里的 <code>safety.md</code>。</p>
   </header>
-  <nav id="filters" class="chips" aria-label="筛选"></nav>
+  <nav id="kinds" class="chips" aria-label="题型"></nav>
+  <nav id="filters" class="chips" aria-label="范围"></nav>
   <section class="status">
     <span id="progress"></span>
     <span id="score"></span>
     <button id="reset" class="link" type="button">清空记录</button>
   </section>
   <main id="card" class="card"></main>
-  <footer>键盘：1 放行 · 2 追问 · 3 拒绝 · 回车下一题</footer>
+  <footer id="keys"></footer>
   <script src="questions.js"></script>
+  <script src="concepts.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

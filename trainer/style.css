@@ -90,6 +90,28 @@ code { background: #eef1f4; padding: .05em .35em; border-radius: 4px; }
   border-radius: 10px; padding: .6rem 1.2rem; font-size: 1rem; cursor: pointer;
 }
 .btn.primary { background: var(--ink); color: #fff; }
+.opt:disabled { cursor: default; }
+.opt.done:hover { filter: none; }
+.opt.is-right { outline: 3px solid var(--go); outline-offset: 2px; }
+.opt.is-wrong { outline: 3px dashed var(--stop); outline-offset: 2px; }
+
+/* 基础练习（单选） */
+.options.choice { grid-template-columns: 1fr; }
+.opt.choice {
+  flex-direction: row; align-items: flex-start; gap: .6rem;
+  background: #fff; border-color: var(--line);
+}
+.opt.choice:hover { background: var(--bg); filter: none; }
+.opt.choice .letter { font-weight: 700; min-width: 1.3rem; }
+.opt.choice .text { flex: 1; }
+.opt.choice.is-right { background: var(--go-bg); border-color: var(--go); }
+.opt.choice.is-wrong { background: var(--stop-bg); border-color: var(--stop); }
+.opt .mark { display: block; font-size: .85rem; font-weight: 600; color: var(--muted); }
+.opt.is-right .mark { color: var(--go); }
+.opt.is-wrong .mark { color: var(--stop); }
+.pill.kind-choice { background: #e8f0fe; }
+.meta .left { display: flex; gap: .4rem; align-items: center; }
+.feedback .tutor { font-size: .9rem; color: var(--muted); }
 .actions { display: flex; gap: .7rem; flex-wrap: wrap; }
 .big { font-size: 1.25rem; font-weight: 600; }
 .summary { text-align: center; }

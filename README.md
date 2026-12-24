@@ -71,7 +71,7 @@ agent-zero-to-hero/
 ├── glossary.md        ← 术语表：一句话 × 办公室类比 × 类比失效处
 ├── levels/            ← 每关讲义（00–15）：README.md 讲义 + LAB.md 动手
 ├── practice/          ← 练习场：你动手做出的东西都在这（不进 Git）
-├── trainer/           ← 红黄绿判断训练器：浏览器打开 index.html
+├── trainer/           ← 判断训练器：放行判断 + 基础练习，浏览器打开 index.html
 ├── templates/         ← 任务单、项目说明书、工作守则等模板
 ├── tools/             ← 练习用的生成脚本
 ├── resources/         ← 外部资源索引、Agent 对照表、命令速查
