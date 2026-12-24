@@ -49,7 +49,7 @@ cp  -v  "./数据/a.csv"  "./备份/a.csv"
 
 ## 🔴 红灯
 
-不在速查表里。看到 `rm`、`sudo`、`>`、`push`、`install`、`kill -9`、`-r`、`*`，回到 [safety.md](../safety.md) 第三节。
+不在速查表里。看到 `rm`、`sudo`、`>`、`push`、`install`、`kill -9`、`-r`、`*`，回到 [safety.md](../safety.md) 第三节。安装命令对应哪种语言，见 [language-cheatsheet.md](language-cheatsheet.md)。
 
 ## 路径符号
 

@@ -3,12 +3,13 @@
 > 原则：能链接官方中文文档就直接链接，本仓库只自制市面上没有的部分。
 > 引用或改编外部材料时注明出处和许可证。"NC"（非商业）许可的边界没有统一说法，企业内部培训稳妥的做法是**引用观点、自己写讲义**，不整段搬运。
 
-## 本仓库自编的三份
+## 本仓库自编的四份
 
 | 文件 | 用途 |
 |---|---|
 | [agents-cheatsheet.md](agents-cheatsheet.md) | 各家 Agent 的概念对照表：同一件事在 ZCode、Codex、WorkBuddy、Claude Code、Gemini CLI 里叫什么 |
 | [shell-cheatsheet.md](shell-cheatsheet.md) | 命令速查："认得即可"的绿灯、黄灯命令，路径符号，怎么读输出，PowerShell 方言速认 |
+| [language-cheatsheet.md](language-cheatsheet.md) | 语言速查：后缀、包管理器、运行前能不能先看懂、常用来做什么 |
 | [../glossary.md](../glossary.md) | 术语表：一句话、办公室类比、类比失效处 |
 
 ## 计算机基础与 Shell
