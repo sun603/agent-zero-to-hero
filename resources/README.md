@@ -7,7 +7,7 @@
 
 | 文件 | 用途 |
 |---|---|
-| [agents-cheatsheet.md](agents-cheatsheet.md) | 各家 Agent 的概念对照表：同一件事在 ZCode、Codex、WorkBuddy、Claude Code、Gemini CLI 里叫什么 |
+| [agents-cheatsheet.md](agents-cheatsheet.md) | 各家 Agent 的概念对照表：同一件事在 ZCode、Codex、WorkBuddy、Claude Code、Gemini CLI、Antigravity 里叫什么；哪几款开箱默认不是"每一步都问我" |
 | [shell-cheatsheet.md](shell-cheatsheet.md) | 命令速查："认得即可"的绿灯、黄灯命令，路径符号，怎么读输出，PowerShell 方言速认 |
 | [language-cheatsheet.md](language-cheatsheet.md) | 语言速查：后缀、包管理器、运行前能不能先看懂、常用来做什么 |
 | [../glossary.md](../glossary.md) | 术语表：一句话、办公室类比、类比失效处 |
