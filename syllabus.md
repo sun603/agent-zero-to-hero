@@ -23,7 +23,7 @@
 | 1 | [文件与路径：Agent 的工作台](levels/01-files-paths/README.md) | 它说找不到文件；学完要交第一次作业 | ✅ 已编写 | ⬜ |
 | 2 | [操作系统与 Shell](levels/02-os-shell/README.md) | 屏幕上滚过一串看不懂的命令 | ✅ 已编写 | ⬜ |
 | 3 | [用户、root 与权限](levels/03-users-permissions/README.md) | 弹窗要 sudo，或报 Permission denied | ✅ 已编写 | ⬜ |
-| 4 | [Git：给项目装上时光机](levels/04-git/README.md) | 它把文件改坏了 | ⬜ 待编写 | ⬜ |
+| 4 | [Git：给项目装上时光机](levels/04-git/README.md) | 它把文件改坏了 | ✅ 已编写 | ⬜ |
 | 5 | [GitHub 与复用](levels/05-github-reuse/README.md) | 网上有人做过一样的东西 | ⬜ 待编写 | ⬜ |
 | 6 | [项目与最小工程流程](levels/06-project-workflow/README.md) | 文件到处都是，别人看不懂 | 🔰 “项目目录选在哪”一节已写，其余待编写 | ⬜ |
 | 7 | [委派与验收](levels/07-delegate-verify/README.md) | 忙了半天，省下的时间又还回去了 | ⬜ 待编写 | ⬜ |
@@ -58,7 +58,7 @@
 | 认识 Java、C/C++、JavaScript、Rust、Python | ⬜ Lv5：语言、后缀、包管理器对照 | ⬜ Lv10 |
 | 编译器、解释器 | — | ⬜ Lv10 |
 | 数据库、Redis | ✅ Lv2 卡 2：一句话；✅ [safety.md](safety.md) 第十节：一句背景 | ⬜ Lv11 |
-| 加密、解密、对称与非对称 | ⬜ Lv4：密钥不能进 Git；⬜ Lv5：密钥对与哈希；✅ [safety.md](safety.md) 铁律 2：加密连接不等于对服务商加密 | ⬜ Lv12 |
+| 加密、解密、对称与非对称 | ✅ Lv4 卡 7：密钥不能进 Git；⬜ Lv5：密钥对与哈希；✅ [safety.md](safety.md) 铁律 2：加密连接不等于对服务商加密 | ⬜ Lv12 |
 | 做练习题、做错了有人讲 | ✅ [判断训练](trainer/index.html)：放行判断 + 基础练习；✅ 陪练讲错题。题目随各关陆续补 | — |
 
 ### 第 2 部分：Agent 基础
