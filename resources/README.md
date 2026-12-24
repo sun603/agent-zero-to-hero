@@ -42,10 +42,10 @@
 
 | 资源 | 语言 | 许可 | 用在哪 |
 |---|---|---|---|
-| [Anthropic Academy：AI Fluency](https://academy.claude.com/courses/ai-fluency-framework-foundations) | 英文 | 免费 | Lv7：4D 框架（委派、描述、判断、尽责） |
-| [Claude Code 最佳实践](https://code.claude.com/docs/en/best-practices) | 英文 | 免费 | Lv7、Lv8：改写成《Agent 使用守则》；无人值守五问 |
+| [Claude Academy：AI Fluency 框架与基础](https://academy.claude.com/courses/ai-fluency-framework-foundations) | 有简体中文 | CC BY-NC-SA 4.0 | Lv7：4D 框架（委派、描述、甄别、尽责）的出处。免费公开课，14 节课约 4 小时。讲义自编，只引用框架 |
+| [Claude Code 最佳实践](https://code.claude.com/docs/en/best-practices) | 英文 | 免费 | Lv7：有现成的就递给它、先拿三个文件试、纠偏两次就换会话、要证据；Lv8：无人值守五问。讲义自编 |
 | [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) | 英文 | 免费 | Lv7：能简单就别复杂 |
-| [Anthropic 内部非工程师团队的用法](https://claude.com/blog/how-anthropic-teams-use-claude-code) | 英文 | 免费 | "能做到什么"的示范 |
+| [Anthropic 内部各团队的用法](https://claude.com/blog/how-anthropic-teams-use-claude-code) | 英文 | 免费 | "能做到什么"的示范：市场团队批量处理广告表格，法务做一个电话转接系统 |
 | [Agent Skills 开放标准](https://agentskills.io) · [agents.md](https://agents.md) | 英文 | 开放标准 / MIT | Lv6、Lv8：规则文件与技能的格式 |
 | [Datawhale easy-vibe](https://github.com/datawhalechina/easy-vibe) | 中文 | CC BY-NC-SA 4.0 | 进阶：从做原型到 Agent 工作流 |
 
