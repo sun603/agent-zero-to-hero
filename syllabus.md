@@ -57,6 +57,9 @@
 | 编程语言、编译、动态与静态、编译型与脚本型 | ✅ Lv5 卡 5：脚本读得懂，编译好的读不懂；✅ [语言速查](resources/language-cheatsheet.md) | ✅ Lv10 卡 1–4：编译器与解释器、脚本型与编译型、动态与静态 |
 | 认识 Java、C/C++、JavaScript、Rust、Python | ✅ Lv5 卡 5；✅ [语言速查](resources/language-cheatsheet.md)：六种语言的后缀、包管理器、用途 | ✅ Lv10 卡 5、卡 6：五种语言各管一摊；`pip`、`npm`、`mvn`、`cargo` 与依赖清单 |
 | 编译器、解释器 | — | ✅ Lv10 卡 2 |
+| 认得安装命令和依赖清单：`pip`、`npm`、`requirements.txt`、`package.json` | ✅ Lv5 卡 5：装之前查包管理器的官网 | ✅ Lv10 卡 6 |
+| 下载来的文件是哪一类：先读再跑，还是看来源和指纹 | ✅ Lv5 卡 5 | ✅ Lv10 卡 3、卡 7 |
+| 密钥与令牌：放在哪，泄露了先做什么 | ✅ Lv4 卡 7：密钥不能进 Git | ✅ Lv12 卡 5、卡 6 |
 | 数据库、Redis | ✅ Lv2 卡 2：一句话；✅ [safety.md](safety.md) 第十节：一句背景 | ✅ Lv11：整关 |
 | 加密、解密、对称与非对称 | ✅ Lv4 卡 7：密钥不能进 Git；✅ Lv5 卡 5：密钥对与哈希（会用，知道哪些是红灯）；✅ [safety.md](safety.md) 铁律 2：加密连接不等于对服务商加密 | ✅ Lv12：整关 |
 | 做练习题、做错了有人讲 | ✅ [判断训练](trainer/index.html)：放行判断 + 基础练习；✅ 陪练讲错题。十六关每关都有题 | — |
