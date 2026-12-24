@@ -27,7 +27,7 @@
 | 5 | [GitHub 与复用](levels/05-github-reuse/README.md) | 网上有人做过一样的东西 | ✅ 已编写 | ⬜ |
 | 6 | [项目与最小工程流程](levels/06-project-workflow/README.md) | 文件到处都是，别人看不懂 | ✅ 已编写 | ⬜ |
 | 7 | [委派与验收](levels/07-delegate-verify/README.md) | 忙了半天，省下的时间又还回去了 | ✅ 已编写 | ⬜ |
-| 8 | [安全与沉淀](levels/08-safety-scale/README.md)（上手篇结业） | 差点把客户名单传上去 | ⬜ 待编写 | ⬜ |
+| 8 | [安全与沉淀](levels/08-safety-scale/README.md)（上手篇结业） | 差点把客户名单传上去 | ✅ 已编写 | ⬜ |
 
 ### 进阶篇（Lv9–Lv15，选学）
 
@@ -72,25 +72,25 @@
 | 缓存；读便宜、输出贵；计费 | ✅ Lv7 卡 7：钱账和省钱习惯 | ⬜ Lv14 |
 | agent loop；turn；step | ✅ Lv0 卡 1：工作循环 | ⬜ Lv14：turn 与 step 的定义 |
 | tool（工具） | ✅ Lv0 卡 1 | ⬜ Lv14 |
-| skill、MCP | ✅ [safety.md](safety.md) 第七节（当风险讲）；✅ Lv6 卡 6：什么时候装、什么时候连；⬜ Lv8：什么时候做成技能 | ⬜ Lv15：各管什么 |
-| computer use、browser use | ⬜ Lv8：没有命令可扫时的三看 | ⬜ Lv15：什么时候用哪个 |
-| memory（记忆） | ✅ Lv0 卡 1："新会话记得什么"；⬜ Lv8：会过时，也是隐私出口 | ⬜ Lv15 |
+| skill、MCP | ✅ [safety.md](safety.md) 第七节（当风险讲）；✅ Lv6 卡 6：什么时候装、什么时候连；✅ Lv8 卡 6：什么时候做成技能 | ⬜ Lv15：各管什么 |
+| computer use、browser use | ✅ Lv8 卡 4：没有命令可扫时的三看；✅ [对照表](resources/agents-cheatsheet.md)第 9 节 | ⬜ Lv15：什么时候用哪个 |
+| memory（记忆） | ✅ Lv0 卡 1："新会话记得什么"；✅ Lv8 卡 7：会过时，也是隐私出口；✅ [对照表](resources/agents-cheatsheet.md)第 10 节 | ⬜ Lv15 |
 | web search（联网搜索） | ✅ [safety.md](safety.md) 第五、六节（当风险讲）；✅ Lv7 卡 5、[题型册](levels/07-delegate-verify/PLAYBOOK.md)：当能力用，追问出处 | ⬜ Lv15 |
-| 构建自己的 harness | ✅ Lv0（规则文件）；✅ Lv6 卡 3：三件套是最小 harness；⬜ Lv8：把纠正沉淀成规则或技能 | ⬜ Lv15：组装。自己写循环不在本课程范围 |
+| 构建自己的 harness | ✅ Lv0（规则文件）；✅ Lv6 卡 3：三件套是最小 harness；✅ Lv8 卡 6：把纠正沉淀成规则或技能 | ⬜ Lv15：组装。自己写循环不在本课程范围 |
 
 ### 第 3 部分：实践能力判断
 
 | 能力项 | 上手篇 | 进阶篇 |
 |---|---|---|
 | 受到启发，知道 Agent 能做什么 | ✅ Lv0 卡 6"它的强项和短板"；✅ Lv2–Lv7：每关的动手是一件办公室里的活；✅ [Lv7 题型册](levels/07-delegate-verify/PLAYBOOK.md) | — |
-| 端到端探索和交付 | ✅ Lv1：第一次交作业；✅ Lv5 卡 1：上传前三查；✅ Lv7：端到端交出一种活；⬜ Lv8：真实小项目 | ⬜ Lv15：搭一套自己的 |
+| 端到端探索和交付 | ✅ Lv1：第一次交作业；✅ Lv5 卡 1：上传前三查；✅ Lv7：端到端交出一种活；✅ Lv8：结业任务 | ⬜ Lv15：搭一套自己的 |
 | 处理多种问题 | ✅ [Lv7 题型册](levels/07-delegate-verify/PLAYBOOK.md)：读资料写摘要、处理表格、批量改名、起草文档 | — |
 | prompt 技巧 | ✅ [任务单模板](templates/task-brief.md)；✅ Lv6 卡 5、动手第 4 步：第一份任务单；✅ Lv7 卡 3：任务单不够用时的四招 | — |
 | 会追问 | ✅ [safety.md](safety.md) 第四节（追问命令三句）；✅ Lv7 卡 5；✅ [safety.md](safety.md) 第四节（追问结论三句） | — |
 | 用别人做好的东西：许可证、署名、供应链、打开别人的项目 | ✅ Lv5 卡 2–卡 6；✅ [safety.md](safety.md) 第七节 | — |
 | 把一个文件夹做成项目：目录结构、三件套、最小流程 | ✅ Lv6 | — |
-| 会写规则 | ✅ Lv0 卡 4、[守则模板](templates/AGENTS-project.md)；✅ Lv6 卡 3；⬜ Lv8：把纠正变成规则或技能 | ⬜ Lv15 |
-| 会分配注意力 | ✅ [safety.md](safety.md)、[判断训练](trainer/index.html) | — |
+| 会写规则 | ✅ Lv0 卡 4、[守则模板](templates/AGENTS-project.md)；✅ Lv6 卡 3；✅ Lv8 卡 6、动手第 6 步：纠错记录 | ⬜ Lv15 |
+| 会分配注意力 | ✅ [safety.md](safety.md)、[判断训练](trainer/index.html)；✅ Lv8：红黄绿、致命三要素、提示注入的综合运用；✅ 结业任务的判断测试 | — |
 
 ## 各关目标与完成标准
 
