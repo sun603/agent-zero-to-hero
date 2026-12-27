@@ -9,16 +9,22 @@
 <body>
   <header>
     <h1>🚦 Agent 判断训练</h1>
-    <p class="sub">两种题。<b>放行判断</b>：看一条 Agent 的执行请求，决定放行、追问还是拒绝。<b>基础练习</b>：单选题，考讲义里的概念。答错的题自动进错题本，每道题都有题号，可以请陪练讲。规则见仓库里的 <code>safety.md</code>。</p>
+    <p class="sub">两种题。<b>放行判断</b>：看一条 Agent 的执行请求，决定放行、追问还是拒绝。<b>基础练习</b>：单选题，考讲义里的概念。答错的题自动进错题本，每道题都有题号，可以请陪练讲。做完点"复制结果"，粘贴给你的 Agent：它会讲错题，并把结果记下来。规则见仓库里的 <code>safety.md</code>。</p>
   </header>
   <nav id="kinds" class="chips" aria-label="题型"></nav>
   <nav id="filters" class="chips" aria-label="范围"></nav>
   <section class="status">
     <span id="progress"></span>
     <span id="score"></span>
+    <button id="export" class="link copy" type="button" title="复制全部答题结果，粘贴给你的 Agent">复制结果</button>
     <button id="reset" class="link" type="button">清空记录</button>
   </section>
   <main id="card" class="card"></main>
+  <div id="copier" class="copier" hidden>
+    <p>你的浏览器不允许网页直接写剪贴板。下面的内容已经选中，按 Ctrl+C（Mac 按 ⌘C）复制，再粘贴给你的 Agent。</p>
+    <textarea id="copier-text" readonly rows="10"></textarea>
+    <button id="copier-close" class="link" type="button">关闭</button>
+  </div>
   <footer id="keys"></footer>
   <script src="questions.js"></script>
   <script src="concepts.js"></script>

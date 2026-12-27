@@ -40,6 +40,16 @@ code { background: #eef1f4; padding: .05em .35em; border-radius: 4px; }
   color: var(--muted); font-size: .9rem; margin: .4rem auto 1rem;
 }
 .link { background: none; border: none; color: var(--stop); cursor: pointer; font-size: .9rem; padding: 0; }
+.link.copy { color: var(--go); }
+
+/* 复制结果失败时的兜底：把内容选中，让学员自己按 Ctrl+C */
+.copier { max-width: 760px; margin: 0 auto 1rem; padding: 0 1rem; }
+.copier p { margin: 0 0 .5rem; font-size: .9rem; color: var(--muted); }
+.copier textarea {
+  width: 100%; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: .85rem; line-height: 1.45; color: var(--ink); background: #fff; border: 1px solid var(--line);
+  border-radius: 10px; padding: .7rem .9rem; resize: vertical;
+}
 
 .card {
   max-width: 760px; margin: 0 auto 1rem; padding: 1.4rem 1.5rem;

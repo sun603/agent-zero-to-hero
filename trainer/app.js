@@ -3,6 +3,7 @@
 //   kind = "judge"  放行判断：看一条执行请求，选 放行 / 追问 / 拒绝。题库在 questions.js
 //   kind = "choice" 基础练习：单选题。题库在 concepts.js
 // 答题记录按题号存在浏览器本地，两种题共用一本错题本。
+// 做过的题可以"复制结果"成一段文字，粘贴给 Agent：Agent 讲错题，并把结果记进过程记录。
 (function () {
   'use strict';
 
@@ -225,9 +226,11 @@
             (n ? '（' + Math.round(roundCorrect * 100 / n) + '%）' : '') + '</p>';
     html += '<p>' + (wrongN === 0 ? '全对。可以回到讲义做过关测试了。'
                                   : '答错的题已放进错题本。隔一天再练一遍只练错题。') + '</p>';
+    html += '<p class="muted">把结果交给你的 Agent：点"复制结果"，粘贴到对话框。它会讲错题，并把结果记下来。</p>';
     html += '<div class="actions">' +
             '<button class="btn primary" data-action="again">再来一轮</button>' +
             (wrongCount() ? '<button class="btn" data-action="wrong">只练错题（' + wrongCount() + '）</button>' : '') +
+            '<button class="btn" data-action="copy">复制结果</button>' +
             '</div>';
     card.className = 'card summary';
     card.innerHTML = html;
@@ -241,6 +244,7 @@
     var st = state.stats[q.id] || { seen: 0, correct: 0 };
     picked = q.kind === 'judge' ? key : Number(key);
     st.seen++; if (right) st.correct++;
+    st.lastPick = picked; st.lastAt = Date.now();
     state.stats[q.id] = st;
     state.wrong[q.id] = !right;
     state.lastRight = right;
@@ -265,6 +269,7 @@
     if (a === 'again') return startRound();
     if (a === 'wrong') { rangeFilter = 'wrong'; return startRound(); }
     if (a === 'all') { kindFilter = 'all'; rangeFilter = 'all'; return startRound(); }
+    if (a === 'copy') return copyResults();
   });
   card.addEventListener('toggle', function (ev) {
     if (ev.target && ev.target.className === 'hint') hintOpen = ev.target.open;
@@ -285,6 +290,73 @@
     if (!window.confirm('清空所有答题记录和错题本？')) return;
     state = blank(); save(); startRound();
   });
+
+  // ---------- 结果导出 ----------
+  // 生成一段可以粘贴给 Agent 的文字：做过的题一题一行。第一行是"判断训练结果 · 日期"，陪练据此认出它。
+  var exportBtn = document.getElementById('export');
+  var copierEl = document.getElementById('copier');
+  var copierText = document.getElementById('copier-text');
+  var exportTimer = null;
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function stamp(ms, withYear) {
+    var d = new Date(ms);
+    return (withYear ? d.getFullYear() + '-' : '') + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) +
+           ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+  }
+  function lastPickLabel(q, st) {
+    if (st.lastPick === undefined || st.lastPick === null) return '未记';
+    if (q.kind === 'judge') return answerLabel(st.lastPick);
+    var letter = LETTERS[st.lastPick] || '?';
+    return letter === LETTERS[q.answer] ? letter : letter + '（正确 ' + LETTERS[q.answer] + '）';
+  }
+  window.a2hFormatResults = function (st) {
+    var byId = {};
+    QS.forEach(function (q) { byId[q.id] = q; });
+    var ids = Object.keys(st.stats).map(Number).sort(function (a, b) { return a - b; });
+    var correct = 0, wrongIds = [], rows = [];
+    ids.forEach(function (id) {
+      var q = byId[id], s = st.stats[id];
+      if (!q) return;
+      correct += s.correct;
+      var right = !st.wrong[id];
+      if (!right) wrongIds.push(id);
+      rows.push('| ' + id + ' | Lv' + q.lv + ' | ' + KIND_LABEL[q.kind] + ' | ' + q.tag + ' | ' + s.seen + ' | ' + s.correct +
+                ' | ' + (right ? '✓' : '✗') + (s.lastAt ? ' ' + stamp(s.lastAt) : '') + ' | ' + lastPickLabel(q, s) + ' |');
+    });
+    var head = '判断训练结果 · ' + stamp(Date.now(), true);
+    if (!rows.length) return head + '\n还没有答题记录。先做几题，再回来复制结果。';
+    // 错题很多时，首行只列前 30 个；完整的在下面的表格里。
+    var wrongLine = ' · 当前错题 ' + wrongIds.length + ' 道：' +
+                    (wrongIds.length > 30 ? wrongIds.slice(0, 30).join('、') + '……（完整的见表格）' : wrongIds.join('、'));
+    return head + '\n' +
+           '已练 ' + rows.length + ' 题（题库共 ' + QS.length + ' 题）· 累计答对 ' + correct + ' 次' +
+           (wrongIds.length ? wrongLine : ' · 没有错题') + '\n\n' +
+           '| 题号 | 关卡 | 题型 | 类别 | 做过 | 答对 | 最近一次 | 你选的 |\n|---|---|---|---|---|---|---|---|\n' +
+           rows.join('\n');
+  };
+  function flashExport(msg) {
+    exportBtn.textContent = msg;
+    if (exportTimer) clearTimeout(exportTimer);
+    exportTimer = setTimeout(function () { exportBtn.textContent = '复制结果'; }, 4000);
+  }
+  // 浏览器不让网页直接写剪贴板时（双击打开的本地页面常见），退回到把内容选中、让学员自己按 Ctrl+C。
+  function copyResults() {
+    var text = window.a2hFormatResults(state);
+    var clip = window.navigator && window.navigator.clipboard;
+    var fail = function () {
+      copierEl.hidden = false;
+      copierText.value = text;
+      copierText.focus();
+      copierText.select();
+    };
+    if (clip && clip.writeText) {
+      clip.writeText(text).then(function () { copierEl.hidden = true; flashExport('已复制。粘贴给你的 Agent'); }, fail);
+    } else {
+      fail();
+    }
+  }
+  exportBtn.addEventListener('click', copyResults);
+  document.getElementById('copier-close').addEventListener('click', function () { copierEl.hidden = true; });
   document.addEventListener('keydown', function (ev) {
     if (ev.target && /input|textarea|select/i.test(ev.target.tagName)) return;
     if (answered || index >= queue.length) {

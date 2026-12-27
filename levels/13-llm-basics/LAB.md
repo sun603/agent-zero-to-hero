@@ -162,4 +162,4 @@ practice/第13关/估算材料 里有三个文件。只读地数一数：每个�
 1. 过关测试（讲义第四节）。
 2. 交作业：对 Agent 说 `我要交作业`。
 3. 上传完成后，回到 `syllabus.md` 把 Lv13 改成 ✅，在学习记录里加一行。
-4. 做几题练习：浏览器打开 [trainer/index.html](../../trainer/index.html)，范围选"进阶篇"。
+4. 做几题练习：浏览器打开 [trainer/index.html](../../trainer/index.html)，范围选"进阶篇"。做完点页面上的"复制结果"，粘贴给 Agent。

@@ -103,4 +103,4 @@
 1. 过关测试（讲义第四节）。
 2. 交作业：对 Agent 说 `我要交作业`。
 3. 上传完成后，回到 `syllabus.md` 把 Lv2 改成 ✅，在学习记录里加一行。
-4. 做几题练习：浏览器打开 [trainer/index.html](../../trainer/index.html)，范围选"Lv2–Lv3"。
+4. 做几题练习：浏览器打开 [trainer/index.html](../../trainer/index.html)，范围选"Lv2–Lv3"。做完点页面上的"复制结果"，粘贴给 Agent。

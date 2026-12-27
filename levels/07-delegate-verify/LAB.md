@@ -112,4 +112,4 @@
 2. 另外三种活留作练习：每种做完，跑一次自检。
 3. 交作业：对 Agent 说 `我要交作业`。
 4. 上传完成后，回到 `syllabus.md` 把 Lv7 改成 ✅，在学习记录里加一行。
-5. 做几题练习：浏览器打开 [trainer/index.html](../../trainer/index.html)，范围选"Lv4–Lv8"。
+5. 做几题练习：浏览器打开 [trainer/index.html](../../trainer/index.html)，范围选"Lv4–Lv8"。做完点页面上的"复制结果"，粘贴给 Agent。
